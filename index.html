@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f2ec">
+  <meta name="description" content="Discover considered, timeless fashion for men, women, and kids at NASHAAD FASHION.">
+  <title>NASHAAD FASHION — Style for Everyone</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="announcement">A little something for your first order: <strong>15% off</strong> with code <strong>WELCOME15</strong></div>
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <button class="icon-button menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <a class="brand" href="#top" aria-label="Nashaad Fashion home">
+        <span class="brand-name">NASHAAD<span>FASHION</span></span>
+        <span class="brand-tagline">STYLE FOR EVERYONE</span>
+      </a>
+      <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+        <a href="#top">Home</a>
+        <a href="#shop" data-nav-category="Men">Men</a>
+        <a href="#shop" data-nav-category="Women">Women</a>
+        <a href="#shop" data-nav-category="Kids">Kids</a>
+        <a href="#shop" data-nav-category="New Arrivals">New Arrivals</a>
+        <a href="#about">About Us</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-button search-toggle" id="searchToggle" aria-label="Focus product search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+        </button>
+        <button class="icon-button cart-toggle" id="cartToggle" aria-label="Open shopping bag">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l1 13H4L5 8Z"></path><path d="M9 9V6a3 3 0 0 1 6 0v3"></path></svg>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+      </div>
+    </div>
+    <div class="search-panel" id="searchPanel">
+      <label class="sr-only" for="searchInput">Search products</label>
+      <input id="searchInput" type="search" placeholder="Search pieces, categories, or styles…" autocomplete="off">
+      <button class="text-button" id="closeSearch" type="button">Close</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="hero-image"></div>
+      <div class="hero-content">
+        <p class="eyebrow light-eyebrow">THE EVERYDAY EDIT</p>
+        <h1 id="heroTitle">Discover<br><em>your style.</em></h1>
+        <p class="hero-copy">Explore the latest fashion collections for men, women, and kids. Thoughtful pieces, made for wherever life takes you.</p>
+        <a class="button button-light" href="#shop">Shop the collection <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="hero-note">A NEW SEASON, YOUR WAY <span>01 — 03</span></div>
+    </section>
+
+    <section class="trust-strip" aria-label="Our promises">
+      <p><span>✳</span> Considered quality</p><i></i>
+      <p><span>✳</span> Easy, everyday style</p><i></i>
+      <p><span>✳</span> Made for everyone</p>
+    </section>
+
+    <section class="section collections-section" id="collections">
+      <div class="section-heading">
+        <div><p class="eyebrow">FIND YOUR FIT</p><h2>Collections for <em>every you.</em></h2></div>
+        <a class="underlined-link" href="#shop">Explore all <span>↗</span></a>
+      </div>
+      <div class="collection-grid">
+        <a class="collection-card collection-women" href="#shop" data-collection="Women">
+          <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1100&q=85" alt="Woman browsing a rack of carefully selected clothing" loading="lazy">
+          <span class="collection-overlay"><small>THE MODERN EDIT</small><strong>Women</strong><span>Shop collection ↗</span></span>
+        </a>
+        <a class="collection-card collection-men" href="#shop" data-collection="Men">
+          <img src="https://images.unsplash.com/photo-1516257984-b1b4d707412e?auto=format&fit=crop&w=1000&q=85" alt="Modern men's fashion in warm neutral tones" loading="lazy">
+          <span class="collection-overlay"><small>MADE TO MOVE</small><strong>Men</strong><span>Shop collection ↗</span></span>
+        </a>
+        <a class="collection-card collection-kids" href="#shop" data-collection="Kids">
+          <img src="https://images.unsplash.com/photo-1503919005314-30d93d07d823?auto=format&fit=crop&w=1000&q=85" alt="Kids enjoying a sunny afternoon outdoors" loading="lazy">
+          <span class="collection-overlay"><small>SMALL, BIG ENERGY</small><strong>Kids</strong><span>Shop collection ↗</span></span>
+        </a>
+      </div>
+    </section>
+
+    <section class="shop-section" id="shop">
+      <div class="section shop-inner">
+        <div class="section-heading shop-heading">
+          <div><p class="eyebrow">A GOOD PLACE TO START</p><h2>Pieces to <em>love.</em></h2></div>
+          <p class="shop-intro">The favorites you’ll reach for again and again.</p>
+        </div>
+        <div class="shop-toolbar">
+          <div class="filter-tabs" role="group" aria-label="Filter products by category">
+            <button class="filter-chip active" type="button" data-filter="All">All pieces</button>
+            <button class="filter-chip" type="button" data-filter="Women">Women</button>
+            <button class="filter-chip" type="button" data-filter="Men">Men</button>
+            <button class="filter-chip" type="button" data-filter="Kids">Kids</button>
+            <button class="filter-chip" type="button" data-filter="New Arrivals">New arrivals</button>
+          </div>
+          <label class="sort-label" for="sortSelect">Sort by
+            <select id="sortSelect">
+              <option value="featured">Featured</option>
+              <option value="newest">Newest</option>
+              <option value="best-selling">Best selling</option>
+              <option value="price-low">Price: low to high</option>
+              <option value="price-high">Price: high to low</option>
+            </select>
+          </label>
+        </div>
+        <p class="results-message" id="resultsMessage" aria-live="polite"></p>
+        <div class="product-grid" id="productGrid" aria-live="polite"></div>
+        <p class="empty-state" id="emptyState" hidden>No pieces match your search. Try another style or category.</p>
+        <div class="shop-bottom"><a class="button button-outline" href="#shop" id="showAllButton">View all pieces <span>↗</span></a></div>
+      </div>
+    </section>
+
+    <section class="editorial">
+      <div class="editorial-image">
+        <img src="https://images.unsplash.com/photo-1485230895905-ec40ba36b9bc?auto=format&fit=crop&w=1500&q=85" alt="Timeless neutral wardrobe styling" loading="lazy">
+        <span class="image-caption">THE ART OF GETTING DRESSED</span>
+      </div>
+      <div class="editorial-copy">
+        <p class="eyebrow">A LITTLE LESS, A LOT MORE</p>
+        <h2>Good style.<br><em>No rulebook.</em></h2>
+        <p>Getting dressed should feel like you. Find the pieces that make your everyday a little more special, with comfort and confidence built in.</p>
+        <a class="underlined-link" href="#about">Our point of view <span>↗</span></a>
+      </div>
+    </section>
+
+    <section class="offer-band">
+      <div><p class="eyebrow light-eyebrow">A LITTLE TREAT, ON US</p><h2>More of what you love.<br><em>For a little less.</em></h2></div>
+      <div class="offer-detail"><span>UP TO</span><strong>30<small>%</small></strong><span>OFF SELECT STYLES</span><a class="button button-light" href="#shop" data-offer-filter="true">Shop the offer ↗</a></div>
+      <p class="offer-footnote">*Discounts shown on eligible pieces. While stocks last.</p>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="about-mark">N<span>F</span></div>
+      <div class="about-copy">
+        <p class="eyebrow">A NOTE FROM US</p>
+        <h2>Style is personal.<br><em>We’re here for all of it.</em></h2>
+        <p>NASHAAD FASHION is a place for feel-good fashion for the whole family. We bring together wearable, thoughtful pieces that make getting dressed the best part of your day—whatever your style, wherever you’re going.</p>
+        <a class="underlined-link" href="#contact">Say hello <span>↗</span></a>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="section contact-inner">
+        <div class="contact-copy">
+          <p class="eyebrow">WE’RE ALL EARS</p>
+          <h2>Let’s talk <em>style.</em></h2>
+          <p>Questions, a kind word, or just want to say hi? We’d love to hear from you.</p>
+          <a class="contact-whatsapp" href="https://wa.me/0000000000" target="_blank" rel="noopener noreferrer"><span>◉</span> Chat with us on WhatsApp <span>↗</span></a>
+          <p class="contact-note">WhatsApp: +000 000 000 000<br>Instagram: <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">@nashaadfashion</a></p>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <div class="form-row">
+            <label>Full name<input name="name" type="text" placeholder="Your name" required minlength="2" autocomplete="name"></label>
+            <label>Email address<input name="email" type="email" placeholder="you@example.com" required autocomplete="email"></label>
+          </div>
+          <label>Subject<input name="subject" type="text" placeholder="What’s on your mind?" required minlength="3"></label>
+          <label>Message<textarea name="message" rows="4" placeholder="Write us a little note…" required minlength="10"></textarea></label>
+          <button class="button button-dark" type="submit">Send message <span>↗</span></button>
+          <p class="form-feedback" id="contactFeedback" role="status"></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="newsletter">
+      <div><p class="eyebrow">THE GOOD STUFF, OCCASIONALLY</p><h2>A little note from <em>us.</em></h2><p>New arrivals, thoughtful edits, and 10% off your first order.</p></div>
+      <form class="newsletter-form" id="newsletterForm">
+        <label class="sr-only" for="newsletterEmail">Your email address</label>
+        <input id="newsletterEmail" type="email" placeholder="Your email address" required>
+        <button type="submit" aria-label="Subscribe to newsletter">Join us <span>↗</span></button>
+        <p id="newsletterFeedback" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-main">
+      <div class="footer-brand">
+        <a class="brand brand-footer" href="#top"><span class="brand-name">NASHAAD<span>FASHION</span></span><span class="brand-tagline">STYLE FOR EVERYONE</span></a>
+        <p>Good clothes. Good feelings.<br>For everyone, every day.</p>
+        <div class="social-links">
+          <a href="https://www.instagram.com/" aria-label="Instagram" target="_blank" rel="noopener noreferrer">ig</a>
+          <a href="https://www.facebook.com/" aria-label="Facebook" target="_blank" rel="noopener noreferrer">f</a>
+          <a href="https://www.pinterest.com/" aria-label="Pinterest" target="_blank" rel="noopener noreferrer">p</a>
+        </div>
+      </div>
+      <div class="footer-column"><h3>Explore</h3><a href="#top">Home</a><a href="#shop">Shop all</a><a href="#shop" data-nav-category="New Arrivals">New arrivals</a><a href="#about">Our story</a></div>
+      <div class="footer-column"><h3>Shop by</h3><a href="#shop" data-nav-category="Women">Women</a><a href="#shop" data-nav-category="Men">Men</a><a href="#shop" data-nav-category="Kids">Kids</a><a href="#shop">Best sellers</a></div>
+      <div class="footer-column"><h3>Here to help</h3><a href="#contact">Contact us</a><a href="#contact">Shipping & returns</a><a href="#contact">FAQs</a><a href="https://wa.me/0000000000" target="_blank" rel="noopener noreferrer">WhatsApp</a></div>
+    </div>
+    <div class="footer-bottom"><span>© <span id="currentYear"></span> NASHAAD FASHION. Made for everyone.</span><span>Thoughtfully chosen. Happily worn.</span><a href="#top">Back to top ↑</a></div>
+  </footer>
+
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping bag" aria-hidden="true">
+    <div class="drawer-header"><div><p class="eyebrow">YOUR GOOD FINDS</p><h2>Your bag <span id="drawerCount">(0)</span></h2></div><button class="icon-button drawer-close" id="closeCart" aria-label="Close shopping bag">×</button></div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-empty" id="cartEmpty"><span>♡</span><p>Your bag is taking a little breather.</p><a href="#shop" class="underlined-link" id="continueShopping">Find something lovely ↗</a></div>
+    <div class="cart-summary" id="cartSummary">
+      <div class="subtotal-row"><span>Subtotal</span><strong id="cartSubtotal">$0.00</strong></div>
+      <p>Shipping and any applicable taxes are calculated at checkout.</p>
+      <button type="button" class="button button-dark checkout-button" id="checkoutButton">Continue to checkout <span>↗</span></button>
+      <button type="button" class="text-button keep-shopping" id="keepShopping">Keep looking</button>
+    </div>
+  </aside>
+
+  <div class="modal-backdrop" id="modalBackdrop">
+    <section class="product-modal" id="productModal" role="dialog" aria-modal="true" aria-labelledby="modalName">
+      <button class="icon-button modal-close" id="closeModal" aria-label="Close product details">×</button>
+      <div id="modalContent"></div>
+    </section>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
